@@ -1,0 +1,8 @@
+saves/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+story_feed.html
+.cursor/
+assets/

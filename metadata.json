@@ -1,0 +1,6 @@
+{
+  "name": "Esports Manager",
+  "description": "Tactical esports manager app with scouting, transfer market, skill-based match engine, and season progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
